@@ -62,9 +62,9 @@
 
 <img width="100%" src="./divider4.svg">
 
-<div align="left">
+<!-- <div align="left">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=999999&color=4ba3f2&width=300&lines=GitHub+Stats" alt="GitHub Stats" />
-</div>
+</div> -->
 
 
 
