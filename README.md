@@ -68,14 +68,14 @@
 
 
 
-<div align="center">
+<!-- <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=zain4849&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=zain4849&layout=compact&theme=tokyonight&hide_border=true" height="165" />
 </div>
 
 <div align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=zain4849&theme=tokyo-night&hide_border=true" alt="GitHub Activity Graph" />
-</div>
+</div> -->
 
 <img width="100%" src="./divider4.svg">
 
